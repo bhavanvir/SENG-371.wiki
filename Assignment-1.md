@@ -1,14 +1,14 @@
-# 2. Request for Proposal (RFP)
+# Request for Proposal (RFP)
 
-# 3. Requirement Document
+# Requirement Document
 
-# 4. Software Self Adaptation
+# Software Self Adaptation
 
-# 5. Architecture
+# Architecture
 
-# 6. UI
+# UI
 
-# 7. Software Source Code
+# Software Source Code
 
 
 
