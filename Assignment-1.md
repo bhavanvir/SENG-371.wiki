@@ -8,7 +8,11 @@
 
 # UI
 
+Using the Balsamiq Prototyping tool, we have developed 5 Low fidelity prototypes that are displayed below. 
 
+## Home Page 
+
+![](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Home%20Page.png)
 
 # Software Source Code
 
