@@ -1,6 +1,6 @@
 # Request for Proposal (RFP)
 
-# Requirement Document
+# Requirement Document (RD)
 
 # Software Self Adaptation
 
