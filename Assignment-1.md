@@ -28,7 +28,7 @@ Using the Balsamiq Prototyping tool, we have developed 5 Low fidelity prototypes
 
 #### Update Queue Information
 
-https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Update%20Queue%20Information.png
+![](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Update%20Queue%20Information.png)
 
 # Software Source Code
 
