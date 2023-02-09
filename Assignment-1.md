@@ -2,8 +2,6 @@
 
 # Requirement Document (RD)
 
-[https://github.com/bhavanvir/SENG-371/blob/main/RD.pdf](https://github.com/bhavanvir/SENG-371/blob/main/RD.pdf)
-
 [Requirements Document (RD)](https://github.com/bhavanvir/SENG-371/blob/main/RD.pdf)
 
 # Software Self Adaptation
