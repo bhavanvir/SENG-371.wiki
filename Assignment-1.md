@@ -33,8 +33,8 @@ Using the Balsamiq Prototyping tool, we have developed 5 Low fidelity prototypes
 
 # Software Source Code
 
-For developing a software for the Emergency Room Flow Manager Project, We will be interacting with React. <br>
-React is an open source JavaScript framework, and we will use it to build our website. 
+For developing a software for the Emergency Room Flow Manager Project, We will be interacting with Django. <br>
+Django is a high-level Python web framework, and we will use it to build our website.
 
 
 
