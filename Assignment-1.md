@@ -1,5 +1,7 @@
 # Request for Proposal (RFP)
 
+[RFP](https://github.com/bhavanvir/SENG-371/blob/main/RFP.pdf)
+
 # Requirement Document (RD)
 
 [Requirements Document (RD)](https://github.com/bhavanvir/SENG-371/blob/main/RD.pdf)
