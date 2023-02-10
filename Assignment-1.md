@@ -11,14 +11,6 @@ One method of applying self adaptation to our program Emergency Room Flow Manage
 
 Another way to apply software self adaptation to the ERFM is by adjusting the estimated wait time based on how many people are in queue. The amount of time that it takes for the queue to decrease by a certain number of people could be taken on multiple instances and averaged to show a more accurate estimated wait time. The wait time can then be adjusted according to this data. This accuracy is significant for users as hospital visits are important and also meets the requirement better.
 
-#### Requesting the user's location and extracting their longitude and latitude.
-
-![image](https://user-images.githubusercontent.com/20825496/218171999-8e94f505-0ac6-4e83-bd3d-8646d090aab2.png)
-
-#### Showing the user their current location.
-
-![image](https://user-images.githubusercontent.com/20825496/218172178-871a6737-1b90-4cbb-b349-7c152cc9718b.png)
-
 # Architecture
 
 # UI
@@ -45,10 +37,18 @@ Using the Balsamiq Prototyping tool, we have developed 5 Low fidelity prototypes
 
 ![](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Update%20Queue%20Information.png)
 
-# Software Source Code
+# Software Development and Tools
 
-For developing a software for the Emergency Room Flow Manager Project, We will be interacting with Django. <br>
+For developing a software for the Emergency Room Flow Manager Project, we will be interacting with Django. <br>
 Django is a high-level Python web framework, and we will use it to build our website.
+
+#### Requesting the user's location and extracting their longitude and latitude.
+
+![image](https://user-images.githubusercontent.com/20825496/218171999-8e94f505-0ac6-4e83-bd3d-8646d090aab2.png)
+
+#### Showing the user their current location.
+
+![image](https://user-images.githubusercontent.com/20825496/218172178-871a6737-1b90-4cbb-b349-7c152cc9718b.png)
 
 
 
