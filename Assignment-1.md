@@ -1,10 +1,10 @@
 # Request for Proposal (RFP)
 
-[Request for Proposal (RFP)](https://github.com/bhavanvir/SENG-371/blob/main/RFP.pdf)
+[Request for Proposal (RFP)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/RFP.pdf)
 
 # Requirement Document (RD)
 
-[Requirements Document (RD)](https://github.com/bhavanvir/SENG-371/blob/main/RD.pdf)
+[Requirements Document (RD)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/RD.pdf)
 
 # Software Self Adaptation
 One method of applying self adaptation to our program Emergency Room Flow Manager (ERFM) is by ranking the hospitals based on how busy they are. The program will initially rank the hospitals based on distance, but as data on a hospital’s busyness comes in, the program will re-rank them accordingly. A hospital’s busyness can be identified based on how many people are in queue and the estimated wait time. The re-ranking will take into account how busy the hospitals are relative to each other. Distance is still an important factor for hospital visits, so it will still be taken into account when listing hospitals. This can be implemented by using a weighted ranking. This re-ranking should guide users to less busier hospitals which should mean less people in queue and less time to wait.
