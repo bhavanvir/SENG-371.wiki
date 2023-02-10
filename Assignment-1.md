@@ -11,7 +11,7 @@ One method of applying self adaptation to our program Emergency Room Flow Manage
 
 Another way to apply software self adaptation to the ERFM is by adjusting the estimated wait time based on how many people are in queue. The amount of time that it takes for the queue to decrease by a certain number of people could be taken on multiple instances and averaged to show a more accurate estimated wait time. The wait time can then be adjusted according to this data. This accuracy is significant for users as hospital visits are important and also meets the requirement better.
 
-# Architecture
+# Architecture(Mental Model)
 
 ![https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Mental%20Model.png](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Mental%20Model.png)
 
