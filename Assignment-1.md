@@ -13,6 +13,8 @@ Another way to apply software self adaptation to the ERFM is by adjusting the es
 
 # Architecture
 
+[High Level Architecture](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/Mental%20Model.png)
+
 # UI
 
 Using the Balsamiq Prototyping tool, we have developed 5 Low fidelity prototypes that are displayed below. 
