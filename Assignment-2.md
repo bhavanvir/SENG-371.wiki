@@ -1,6 +1,6 @@
-# Request for Proposal (RFP)
+# Request for Changes in Requirement Document
 
-[Request for Proposal (RFP)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%201/RFP.pdf)
+
 
 # Requirement Document (RD)
 
