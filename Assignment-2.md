@@ -12,7 +12,9 @@
 
 Below you can find the updated high-level architecture we have developed for our application.
 
-
-
 # Continuous Integration and Continuous Delivery (CI/CD)
 
+# Implement a Limited Functionality App 
+
+Please follow the steps outlined in the 
+[README.md](https://github.com/bhavanvir/SENG-371/blob/main/README.md) file attached in the root of this repository to get the limited functionality application running locally on your machine.
