@@ -21,7 +21,7 @@ In the diagram above, the red text is the changed and new feature being deployed
 For Continuous Integration and Continuous Delivery, we have decided to use Github Actions. On Github, after choosing the repository, we chose Actions, and we created a new workflow. Because we are developing a python project using Django, we opted to use the Django workflow, and started configuring it. 
 This workflow builds and tests a Django project, and every time we update our code and push the updated code to Github, it will automatically run tests that are implemented in the tests.py file. Below, the screenshot of the testcase we have implemented can be found. 
 
-![https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/test.png](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/test.png)
+![https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/test_pass.png](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/test_pass.png)
 
 In this code snippet, we try to check whether the title of our webpage matches our projects name. Our testcase fails as loading our website takes longer than the implicit waiting time. In the next milestone, we will aim to to keep the loading time for our website shorter, and make the testcase pass. 
 
