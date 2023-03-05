@@ -1,10 +1,13 @@
 # Request for Changes in Requirement Document
 
+[Request for Changes in Requirement Document (1)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/ChangeRequest1.pdf)
 
+[Request for Changes in Requirement Document (2)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/ChangeRequest2.pdf)
 
 # Updated Requirement Document
 
 
+[Updated Requirement Document](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/RD.pdf)
 
 # Updated High-Level Architecture (Mental Model) 
 
