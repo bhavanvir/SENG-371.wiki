@@ -25,6 +25,10 @@ This workflow builds and tests a Django project, and every time we update our co
 
 In this code snippet, we try to check whether the title of our webpage matches our projects name. Our testcase fails as loading our website longer than the implicit waiting time. In the next milestone, we will aim to to keep the loading time for our website shorter, and make the testcase pass. 
 
+This tool helps automate our testcases. Everytime we update our project, and push the changed code to Github, these tests will automatically run and test the changed code. 
+
+Github Actions is better than other tools as it is easy to use even for those who have no experience with Continuous Integration and Continuous Deployment. It is also free to use, and there are many workflows to choose from for different kinds of projects. 
+
 # Implement a Limited Functionality App 
 
 Please follow the steps outlined in the 
