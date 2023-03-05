@@ -11,6 +11,9 @@
 # Updated High-Level Architecture (Mental Model) 
 
 Below you can find the updated high-level architecture we have developed for our application.
+![https://github.com/bhavanvir/SENG-371/blob/338f57bfe1bfe9b4d4a967cccd765090646e05ad/Assignment%201/updated%20Mental%20diagram.jpg](https://github.com/bhavanvir/SENG-371/blob/338f57bfe1bfe9b4d4a967cccd765090646e05ad/Assignment%201/updated%20Mental%20diagram.jpg)
+
+In the diagram above, the red text means the change and the new feature being developed for the system. The purple, green, and blue boxes indicate communication, knowledge and operational components, respectively. As the diagram suggests, the security, Axios, holds access control over the ERFM. We support and maintain the system separately correctly. ENFR supports multimedia support and would display a queue option for emergency and non-emergency queues, providing the patients with a real-time message gateway about the wait time and doctors’ ratings on different pathology. The patients in the hospital would first have to sign in using the online form to answer questions for verification. The newly developed features of the system would show how long it would take for you to reach the closest hospital with the least amount of wait time for both emergency and non-emergency access.
 
 # Continuous Integration and Continuous Delivery (CI/CD)
 
