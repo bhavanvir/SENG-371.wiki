@@ -23,7 +23,7 @@ This workflow builds and tests a Django project, and every time we update our co
 
 ![https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/test_pass.png](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%202/test_pass.png)
 
-In this code snippet, we try to check whether the title of our webpage matches our projects name. Our testcase fails as loading our website takes longer than the implicit waiting time. In the next milestone, we will aim to to keep the loading time for our website shorter, and make the testcase pass. 
+In this code snippet, we try to check whether the title of our webpage matches our projects name. Our testcase passes but loading our website takes longer than expected. In the next milestone, we will aim to to keep the loading time shorter for our website.
 
 This tool helps automate our testcases. Every time our project is updated, and push the changed code to Github, these tests will automatically run and test the changed code. 
 
