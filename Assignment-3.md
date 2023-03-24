@@ -20,6 +20,43 @@ Our lack of mobile experience can be resolved relatively simply by going through
 ![Fishbone Diagram 2 for Analysis 4](https://cdn.discordapp.com/attachments/614629290889314455/1088737577919598612/RCA-fish-4-2.png)
 While our UI Design was built around desktop computers and a direct translation of the current UI might be difficult to port to mobile, there is most likely a way to design the UI such that it suits mobile devices. Similarly above, any gap of knowledge regarding the design of mobile UI can be filled in through online resources. As for demand regarding mobile, there is clearly interest for mobile support as it was a change that was requested in the first place. Therefore, the reason of a lack of UI design for mobile devices can be pinpointed as the difficulty in designing, testing, and implementing such functionality within the given time and current scope of the project.
 
-# Goal Quality Metric
+# Goal Quality Metric (GQM)
+
+## GQM 1: 
+
+To-do...
+
+## GQM 2:
+
+To-do...
+
+## GQM 3:
+
+To-do...
+
+## GQM 4: Unfriendly Mobile UI
+
+### Define Goal:
+We want to define the goal in terms of determining if mobile support is viable with respect to the time needed for such an implementation and and the time left in the course. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
+
+Therefore, the goal can be described as follows:
+
+**"Analyze the scope of the project to identify whether or not there is enough time to design, test, and implement mobile support from the viewpoint of developers, clients, and the instructional team in the context of course's time and scope constraints."**
+
+### Quantify Goal with a Question:
+When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also important to consider which aspects of the goal is associated to each perspective: the time left in the course, the development time, and the client demand. 
+
+Therefore, the questions can be defined as follows:
+* How much time do we have left in the course?
+* How long would it take for the developers to learn and implement a mobile UI for their program?
+* How much client demand is there for this functionality?
+
+### Metric:
+When deciding the metrics to determine which data needs to be gathered, it is important to ask how each question can be answered with a quantity. The course length must be considered with respect to the due date of the project's last milestone. In terms of development time, it can be measured with man-hours and the developers can be asked about their experiences with mobile development and how long they think it will take to implement. Client demand is a bit tricky to quantify but they can perhaps be surveyed using a Likert scale to gauge their interest in mobile support.
+
+Therefore, the metrics to provide possible answers are:
+* Days left in terms of the date of the last milestone submission
+* Man-hours for development time
+* Survey scores for functionality demand from the client
 
 # Implement a Fully Functional App
