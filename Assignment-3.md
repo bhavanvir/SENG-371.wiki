@@ -52,11 +52,23 @@ Therefore, the questions can be defined as follows:
 * How much client demand is there for this functionality?
 
 ### Metric:
-When deciding the metrics to determine which data needs to be gathered, it is important to ask how each question can be answered with a quantity. The course length must be considered with respect to the due date of the project's last milestone. In terms of development time, it can be measured with man-hours and the developers can be asked about their experiences with mobile development and how long they think it will take to implement. Client demand is a bit tricky to quantify but they can perhaps be surveyed using a Likert scale to gauge their interest in mobile support.
+When deciding the metrics to determine which data needs to be gathered, it is important to ask how each question can be answered with a quantity. The course length must be considered with respect to the due date of the project's last milestone, the semester's end date, and the date of when the instructional team is willing to accept submissions. In terms of development time, it can be measured with man-hours and the developers can be asked about their experiences with mobile development and how long they think it will take to implement. Client demand is a bit tricky to quantify but they can perhaps be surveyed using a Likert scale to gauge their interest in mobile support.
 
 Therefore, the metrics to provide possible answers are:
-* Days left in terms of the date of the last milestone submission
-* Man-hours for development time
-* Survey scores for functionality demand from the client
+* How much time do we have left in the course?
+  * Days left in terms of the date of the last milestone submission
+  * The semester's end date 
+  * The instructional team's date for accepting submissions
+* How long would it take for the developers to learn and implement a mobile UI for their program?
+  * Hours to design a mobile UI
+  * Hours to learn mobile development
+  * Man-hours for programming the implementation
+* How much client demand is there for this functionality?
+  * Survey scores for functionality demand from the client
+  * Survey scores for UI preferences
+  * Researching current systems and seeing the amount of demand and/or praise for mobile support
+
+Overall, the GQM for the RCA on Unfriendly Mobile UI can be summarized with the following:
+![GQM for Unfriendly Mobile UI](https://cdn.discordapp.com/attachments/614629290889314455/1089428615168524338/S371_A3_-_GQM_4.png)
 
 # Implement a Fully Functional App
