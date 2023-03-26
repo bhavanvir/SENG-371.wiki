@@ -42,6 +42,11 @@ Therefore, the questions can be defined as follows:
 
 ### Metric:
 When deciding the metrics to determine which data needs to be gathered, it is essential to ask how each question can be answered with a quantity. The course length must be considered concerning the due date of the project's last milestone, the semester's end date, and the date of when the instructional team is willing to accept submissions. In terms of development time, it can be measured with man-hours, and the developers can be asked about how long they think it will take to implement. Client demand is a bit tricky to quantify. Still, they can be surveyed using a survey to gauge their interest in the effectiveness of this change in providing more accurate and helpful information to patients who require urgent care and expanding the system's capabilities.
+ * Number of customer support requests received per day/week/month.
+  * Average time is taken to resolve customer support requests.
+  * Customer satisfaction ratings based on feedback surveys.
+  * Number of unresolved customer support requests.
+   * Number of unresolved customer support requests.
 
 Overall, the GQM for the RCA on lack of Emergency Wait Time Support can be summarized as follows.
 ![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089484005847617576/GQM_1.png?width=1440&height=660)
