@@ -10,7 +10,7 @@ Our clients expressed a desire to incorporate wait times for emergency services 
 
 ## Analysis 3: No Mobile Functionality
 
-Our clients requested to make the website compatible with mobile devices, and the cause of this request was many of the users were not able to use our application through their mobile devices. We are currently modifying the existing application to make it compatible for mobile devices as well, and once it is done, we believe that the effects will increase accessibility for our users, and provide a better user experience. 
+Our clients have requested to have the website optimized for mobile devices, citing issues with user accessibility. Consequently, we are presently engaged in the process of modifying the existing application to ensure compatibility with mobile devices. Upon completion of this undertaking, we anticipate a marked improvement in user accessibility, resulting in an enhanced user experience. The fishbone diagram presented below explores some potential causes to the absence of mobile functionality.
 
 ## Analysis 4: Unfriendly Mobile UI
 
