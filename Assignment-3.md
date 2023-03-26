@@ -162,3 +162,5 @@ Overall, the GQM for the RCA on Unfriendly Mobile UI can be summarized with the 
 ![GQM for Unfriendly Mobile UI](https://cdn.discordapp.com/attachments/614629290889314455/1089428615168524338/S371_A3_-_GQM_4.png)
 
 # Implement a Fully Functional App
+
+Please follow the steps outlined in the [README.md](https://github.com/bhavanvir/SENG-371/blob/main/README.md) file attached in the root of this repository to get the fully functional application running locally on your machine.
