@@ -25,11 +25,11 @@ While our UI Design was built around desktop computers and a direct translation 
 ## GQM 1: 
 
 ### Define Goal:
-We want to define the goal in terms of accommodating clients' request about adding the feature to display wait times for emergency services in your system. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
+We want to define the goal in terms of accommodating clients' request about adding the feature to display wait times for emergency services in our system. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
 
 Therefore, the goal can be described as follows:
 
-**"Analyze the project scope to identify whether or not there is enough time to include this display of emergence queue in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
+**"Analyze the project scope to identify whether or not there is enough time to include this functionality; display of emergence queue in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
 
 ### Quantify Goal with a Question:
 When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also essential to consider which aspects of the goal are associated with each perspective: the time left in the course, the development time, and the client demand. 
@@ -60,7 +60,7 @@ We want to define the goal by providing a wait time estimate to help users make 
 
 Therefore, the goal can be described as follows:
 
-**"Analyze the project scope to identify whether or not there is enough time to include this, providing an estimate time of emergence queue in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
+**"Analyze the project scope to identify whether or not there is enough time to modify and develop our application by providing an estimated time of emergence queue in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
 
 ### Quantify Goal with a Question:
 When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also essential to consider which aspects of the goal are associated with each perspective: the time left in the course, the development time, and the client demand. 
@@ -87,7 +87,37 @@ Overall, the GQM for the RCA on Not Enough Features can be summarized as follows
 
 ## GQM 3:
 
-To-do...
+### Define Goal:
+We want to define the goal by Modifying an existing application to make it compatible with mobile devices. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
+
+Therefore, the goal can be described as follows:
+
+**"Analyze the project scope to identify whether or not there is enough time to Modify an existing application to make it compatible with mobile devices in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
+
+### Quantify Goal with a Question:
+When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also essential to consider which aspects of the goal are associated with each perspective: the time left in the course, the development time, and the client demand. 
+
+Therefore, the questions can be defined as follows:
+* What are the most important features and functionalities for mobile users?
+* What are the most common user pain points when accessing the website on a mobile device?
+* How can we improve the website's mobile user interface design?
+* How can we optimize the website's performance on mobile devices?
+
+
+
+### Metric:
+When deciding the metrics to determine which data needs to be gathered, it is essential to ask how each question can be answered with a quantity. The course length must be considered concerning the due date of the project's last milestone, the semester's end date, and the date the instructional team is willing to accept submissions. In terms of development time, it can be measured with man-hours, and the developers can be asked about how long they think it will take to implement. Client demand is a bit tricky to quantify. Still, they can be surveyed using a survey providing a pie chart of the percentage of mobile users who access the website regularly and their complains.
+
+The metrics to provide possible answers are:
+ * Percentage of mobile users who access the website regularly.
+ * Average page load time for mobile devices. 
+ * Man-hours for programming the implementation
+ * Days left in terms of date to the last milestone submission
+ * User satisfaction based on online survey
+ * Number of user complaints or support tickets related to mobile functionality
+
+Overall, the GQM for the RCA on Not Enough Features can be summarized as follows.
+![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089491692056490056/GQM_3.png?width=1259&height=676)
 
 ## GQM 4: Unfriendly Mobile UI
 
