@@ -27,7 +27,7 @@ While our UI Design was built around desktop computers and a direct translation 
 
 # Goal Quality Metric (GQM)
 
-## GQM 1: 
+## GQM 1: Lack of Emergency Wait Time Support
 
 ### Define Goal:
 We want to define the goal in terms of accommodating clients' request about adding the feature to display wait times for emergency services in our system. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
@@ -58,7 +58,7 @@ The metrics to provide possible answers are:
 Overall, the GQM for the RCA on lack of Emergency Wait Time Support can be summarized as follows.
 ![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089484005847617576/GQM_1.png?width=1440&height=660)
 
-## GQM 2:
+## GQM 2: Not Enough Features
 
 ### Define Goal:
 We want to define the goal by providing a wait time estimate to help users make informed decisions in emergencies. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
