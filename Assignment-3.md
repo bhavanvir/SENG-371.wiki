@@ -66,7 +66,7 @@ Therefore, the goal can be described as follows:
 When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also essential to consider which aspects of the goal are associated with each perspective: the time left in the course, the development time, and the client demand. 
 
 Therefore, the questions can be defined as follows:
-* What was the impact of adding the feature to display wait times for emergency services in addition to non-emergency services and queue length in hospitals?
+* What feature requests have our clients made for our application?
 * How will implementing these features increase the functionality of our application?
 * What benefits will our clients and our business gain from these additional features?
 
