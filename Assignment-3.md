@@ -10,7 +10,7 @@ Our prior solution solely provided support for displaying wait times for non-eme
 
 Our clients expressed a desire to incorporate wait times for emergency services into our system, as they found our application to be lacking in user features. The addition of this feature has significantly enhanced the overall functionality of our application. The fishbone diagram presented below outlines potential factors contributing to the inadequate amount of features. 
 
-![](https://cdn.discordapp.com/attachments/594647710116610048/1089667988325683331/fishbone2.png)
+![](https://cdn.discordapp.com/attachments/594647710116610048/1089683051384144023/foshbone2.png)
 ## Analysis 3: No Mobile Functionality
 
 Our clients have requested to have the website optimized for mobile devices, citing issues with user accessibility. Consequently, we are presently engaged in the process of modifying the existing application to ensure compatibility with mobile devices. Upon completion of this undertaking, we anticipate a marked improvement in user accessibility, resulting in an enhanced user experience. The fishbone diagram presented below explores some potential causes of the absence of mobile functionality.
