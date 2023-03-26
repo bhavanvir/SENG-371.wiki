@@ -24,7 +24,27 @@ While our UI Design was built around desktop computers and a direct translation 
 
 ## GQM 1: 
 
-To-do...
+### Define Goal:
+We want to define the goal in terms of accommodating clients' request about adding the feature to display wait times for emergency services in your system. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
+
+Therefore, the goal can be described as follows:
+
+**"Analyze the project scope to identify whether or not there is enough time to include this display of emergence queue in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
+
+### Quantify Goal with a Question:
+When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also essential to consider which aspects of the goal are associated with each perspective: the time left in the course, the development time, and the client demand. 
+
+Therefore, the questions can be defined as follows:
+* What was the impact of adding the feature to display wait times for emergency services in addition to non-emergency services and queue length in hospitals?
+* Did this change improve the system's ability to provide more accurate and helpful information to patients who require urgent care?
+* Did this change expand the system's capabilities beyond non-emergency services and hospital queue length?
+
+
+### Metric:
+When deciding the metrics to determine which data needs to be gathered, it is essential to ask how each question can be answered with a quantity. The course length must be considered concerning the due date of the project's last milestone, the semester's end date, and the date of when the instructional team is willing to accept submissions. In terms of development time, it can be measured with man-hours, and the developers can be asked about how long they think it will take to implement. Client demand is a bit tricky to quantify. Still, they can be surveyed using a survey to gauge their interest in the effectiveness of this change in providing more accurate and helpful information to patients who require urgent care and expanding the system's capabilities.
+
+Overall, the GQM for the RCA on Unfriendly Mobile UI can be summarized with the following.
+![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089484005847617576/GQM_1.png?width=1440&height=660)
 
 ## GQM 2:
 
