@@ -3,6 +3,7 @@
 ## Analysis 1: Lack of Emergency Wait Time Support
 
 Our prior solution solely provided support for displaying wait times for non-emergency services and the number of patients in queue at hospitals. However, our clients have requested the inclusion of wait times for emergency services within our system. The rationale behind this modification is to furnish patients with more comprehensive information, particularly those requiring immediate medical attention. Following the addition of this feature to our system, we were able to offer patients more accurate estimates of the waiting time for emergency services. The fishbone diagram below identifies possible causes for the lack of emergency wait time support.
+
 ![](https://cdn.discordapp.com/attachments/594647710116610048/1089667954884493462/fishbone1.png)
 
 ## Analysis 2: Not Enough Features
