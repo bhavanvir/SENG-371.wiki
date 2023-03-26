@@ -8,7 +8,7 @@ Our prior solution solely provided support for displaying wait times for non-eme
 
 ## Analysis 2: Not Enough Features
 
-Our clients expressed a desire to incorporate wait times for emergency services into our system, as they found our application to be lacking in user features. The addition of this feature has significantly enhanced the overall functionality of our application. The fishbone diagram presented below outlines potential factors contributing to the inadequate amount of features. 
+Our clients expressed a desire to incorporate wait times for emergency services into our system, as they found our application to be lacking in user features. The addition of this feature has significantly enhanced the overall functionality of our application. The fishbone diagram presented below outlines potential factors contributing to the inadequate number of features. 
 
 ![](https://cdn.discordapp.com/attachments/594647710116610048/1089683051384144023/foshbone2.png)
 ## Analysis 3: No Mobile Functionality
