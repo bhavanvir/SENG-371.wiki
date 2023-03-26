@@ -83,7 +83,7 @@ The metrics to provide possible answers are:
  * Revenue
 
 Overall, the GQM for the RCA on Not Enough Features can be summarized as follows.
-![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089487765261013023/GQM_2_.png?width=1383&height=676)
+![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089489480395796580/GQM_2.png?width=1383&height=676)
 
 ## GQM 3:
 
