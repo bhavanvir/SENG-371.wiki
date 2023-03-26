@@ -15,7 +15,7 @@ Our clients expressed a desire to incorporate wait times for emergency services 
 
 Our clients have requested to have the website optimized for mobile devices, citing issues with user accessibility. Consequently, we are presently engaged in the process of modifying the existing application to ensure compatibility with mobile devices. Upon completion of this undertaking, we anticipate a marked improvement in user accessibility, resulting in an enhanced user experience. The fishbone diagram presented below explores some potential causes of the absence of mobile functionality.
 
-![](https://cdn.discordapp.com/attachments/594647710116610048/1089668041765302364/fishbone3.png)
+![](https://cdn.discordapp.com/attachments/594647710116610048/1089685643459825724/foshbone3.png)
 
 ## Analysis 4: Unfriendly Mobile UI
 
