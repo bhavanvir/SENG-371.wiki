@@ -6,11 +6,11 @@ Our prior solution solely provided support for displaying wait times for non-eme
 
 ## Analysis 2: Not Enough Features
 
-Our clients wanted to display the wait times for emergency services in our system, and the cause of this request was to our application was not offering lots of features for the users. Displaying the wait times for emergency services feature to our application, increased the functionality of our application. 
+Our clients expressed a desire to incorporate wait times for emergency services into our system, as they found our application to be lacking in user features. The addition of this feature has significantly enhanced the overall functionality of our application. The fishbone diagram presented below outlines potential factors contributing to the inadequate amount of features. 
 
 ## Analysis 3: No Mobile Functionality
 
-Our clients requested to make the website compatible with mobile devices, and the cause of this request was many of the users were not able to use our application through their mobile devices. We are currently modifying the existing application to make it compatible for mobile devices as well, and once it is done, we believe that the effects will increase accessibility for our users, and provide a better user experience.
+Our clients requested to make the website compatible with mobile devices, and the cause of this request was many of the users were not able to use our application through their mobile devices. We are currently modifying the existing application to make it compatible for mobile devices as well, and once it is done, we believe that the effects will increase accessibility for our users, and provide a better user experience. 
 
 ## Analysis 4: Unfriendly Mobile UI
 
