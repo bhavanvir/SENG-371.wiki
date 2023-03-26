@@ -90,7 +90,7 @@ The metrics to provide possible answers are:
 Overall, the GQM for the RCA on Not Enough Features can be summarized as follows.
 ![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089489480395796580/GQM_2.png?width=1383&height=676)
 
-## GQM 3:
+## GQM 3: No Mobile Functionality
 
 ### Define Goal:
 We want to define the goal by Modifying an existing application to make it compatible with mobile devices. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
