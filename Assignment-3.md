@@ -55,7 +55,35 @@ Overall, the GQM for the RCA on lack of Emergency Wait Time Support can be summa
 
 ## GQM 2:
 
-To-do...
+### Define Goal:
+We want to define the goal by providing a wait time estimate to help users make informed decisions in emergencies. The client and developers should be involved and probed for their thoughts, but also the instructional team should be consulted for advice regarding the issue as well.
+
+Therefore, the goal can be described as follows:
+
+**"Analyze the project scope to identify whether or not there is enough time to include this, providing an estimate time of emergence queue in our system from the viewpoint of developers. clients, and the instructional team in the context of the course's time and scope constraints."**
+
+### Quantify Goal with a Question:
+When asking questions to tackle this goal, each perspective should be considered: the course (and instructional team), the developers, and the clients. It is also essential to consider which aspects of the goal are associated with each perspective: the time left in the course, the development time, and the client demand. 
+
+Therefore, the questions can be defined as follows:
+* What was the impact of adding the feature to display wait times for emergency services in addition to non-emergency services and queue length in hospitals?
+* How will implementing these features increase the functionality of our application?
+* What benefits will our clients and our business gain from these additional features?
+
+
+
+### Metric:
+When deciding the metrics to determine which data needs to be gathered, it is essential to ask how each question can be answered with a quantity. The course length must be considered concerning the due date of the project's last milestone, the semester's end date, and the date the instructional team is willing to accept submissions. In terms of development time, it can be measured with man-hours, and the developers can be asked about how long they think it will take to implement. Client demand is a bit tricky to quantify. Still, they can be surveyed using a survey to gauge their interest in providing a comprehensive system that displays both the emergence and non-emergency wait time, expanding the system's capabilities.
+
+The metrics to provide possible answers are:
+ *Number of feature requests made by clients
+ * Days left in terms of date to the last milestone submission
+ * Man-hours for programming the implementation
+ * User satisfaction.
+ * Revenue
+
+Overall, the GQM for the RCA on Not Enough Features can be summarized as follows.
+![GQM for Lack of Emergency Wait Time Support](https://media.discordapp.net/attachments/360322626612101132/1089487765261013023/GQM_2_.png?width=1383&height=676)
 
 ## GQM 3:
 
