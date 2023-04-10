@@ -1,12 +1,12 @@
-# 2. Request for (20% to 30%) Changes
+# Request for (20% to 30%) Changes
 
-# 3. Finalize the Requirement Document
+# Finalize the Requirement Document
 
-# 4. Finalize the Architecture (Mental Model)
+# Finalize the Architecture (Mental Model)
 
-# 5. Software Self Adaptation
+# Software Self Adaptation
 
-# 6. Maintain the development pipeline that supports Continuous Integration and Continuous Delivery (CI/CD)
+# Maintain the development pipeline that supports Continuous Integration and Continuous Delivery (CI/CD)
 
-# 7. Implement the Application 100% 
+# Implement the Application 100% 
 
