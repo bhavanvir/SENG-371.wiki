@@ -28,7 +28,7 @@ In Assignment 1, it was written that one of the ways software self adaptation co
 
 For Continuous Integration and Continuous Delivery, we have decided to use Github Actions. On Github, after choosing the repository, we chose Actions, and we created a new workflow. Because we are developing a python project using Django, we opted to use the Django workflow, and started configuring it. This workflow builds and tests a Django project, and every time we update our code and push the updated code to Github, it will automatically run tests that are implemented in the tests.py file. 
 
-To implement this, we have created 2 test cases for our application in the tests.py file. The first test case tests the title of the page, and the second test case tests whether the map exists on our website. Both the testcases passes successfully. Below, you can see the content of the tests.py file : 
+To implement this, we have created 2 test cases for our application in the tests.py file. The first test case tests the title of the page, and the second test case tests whether the map exists on our website. Both the testcases passes successfully. Below, you can see the content of the tests.py file: 
 
 ![https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/code_snippet.png](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/code_snippet.png)
 
