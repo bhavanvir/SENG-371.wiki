@@ -14,3 +14,12 @@
 
 # Implement the Application 100% 
 
+We have fully completed the development of our application after 20% changes requested by the clients. These changes include : 
+
+
+
+
+
+Please follow the steps outlined in the [README.md](https://github.com/bhavanvir/SENG-371/blob/main/README.md) file attached in the root of this repository to get the fully functional application running locally on your machine.
+
+
