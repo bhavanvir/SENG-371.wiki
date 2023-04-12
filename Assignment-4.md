@@ -1,8 +1,12 @@
 # Request for (20% to 30%) Changes
 
-[Request for Changes in Requirement Document (1)](https://github.com/bhavanvir/SENG371/blob/f25d863eb7c461e7a3e586958cd90379427cf17c/Assignment%204/ChangeRequest1.pdf)
+[Request for Changes in Requirement Document (1)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/ChangeRequest1.pdf)
 
 [Request for Changes in Requirement Document (2)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/ChangeRequest2.pdf)
+
+[Request for Changes in Requirement Document (4)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/ChangeRequest4.pdf)
+
+[Request for Changes in Requirement Document (5)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/ChangeRequest5.pdf)
 
 # Finalize the Requirement Document
 
