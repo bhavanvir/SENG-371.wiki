@@ -7,6 +7,7 @@
 [Updated Requirement Document (RD)](https://github.com/bhavanvir/SENG-371/blob/main/Assignment%204/RD.pdf)
 
 # Finalize the Architecture (Mental Model)
+[Finalized Mental Model](https://github.com/bhavanvir/SENG-371/blob/ee06e8e315a7aa249e6acd237a5b9f5af141c41e/Assignment%204/Final%20Mental%20diagram.jpg)
 
 # Software Self Adaptation
 
