@@ -26,11 +26,12 @@ In Assignment 1, it was written that one of the ways software self adaptation co
 
 # Implement the Application 100% 
 
-We have fully completed the development of our application after 20% changes requested by the clients. These changes include : 
+We have fully completed the development of our application after 20% changes requested by the clients. These changes include: 
 
-
-
-
+- Moving the location of the "🏠" (home) button to the bottom-right of the screen and applying a modern styling to it.
+- Having the hospital information pop-up at the bottom-middle of the screen be close-able.
+- Improving the algorithm used for calculating wait times and updating queue lengths.
+- Making additional stylistic changes to the pop-up and general layout of the web page.
 
 Please follow the steps outlined in the [README.md](https://github.com/bhavanvir/SENG-371/blob/main/README.md) file attached in the root of this repository to get the fully functional application running locally on your machine.
 
