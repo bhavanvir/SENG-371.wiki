@@ -26,6 +26,16 @@ In Assignment 1, it was written that one of the ways software self adaptation co
 
 # Maintain the development pipeline that supports Continuous Integration and Continuous Delivery (CI/CD)
 
+For Continuous Integration and Continuous Delivery, we have decided to use Github Actions. On Github, after choosing the repository, we chose Actions, and we created a new workflow. Because we are developing a python project using Django, we opted to use the Django workflow, and started configuring it. This workflow builds and tests a Django project, and every time we update our code and push the updated code to Github, it will automatically run tests that are implemented in the tests.py file. 
+
+To implement this, we have created 2 test cases for our application in the tests.py file. The first test case tests the title of the page, and the second test case tests whether the map exists on our website. Both the testcases passes successfully. Below, you can see the content of the tests.py file : 
+
+
+
+This tool helps automate our testcases. Every time our project is updated, and push the changed code to Github, these tests will automatically run and test the changed code.
+
+Github Actions is better than other tools as it is easy to use even for those who have no experience with Continuous Integration and Continuous Deployment. It is also free to use, and there are many workflows to choose from for different kinds of projects.
+
 # Implement the Application 100% 
 
 We have fully completed the development of our application after 20% changes requested by the clients. These changes include: 
